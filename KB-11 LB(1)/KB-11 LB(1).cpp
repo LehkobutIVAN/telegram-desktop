@@ -10,6 +10,7 @@ class Товар {
 private:
     std::string назва;
     int термінПридатності;
+    std::string qqqq = "privit vid Romana";
 
 public:
     // в) Конструктори
