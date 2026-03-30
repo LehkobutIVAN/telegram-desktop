@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KB-11 LB(1)/KB-11 LB(1).vcxproj" />
+</Solution>
